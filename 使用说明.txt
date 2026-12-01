@@ -29,3 +29,10 @@ Goggles Bridge 简体中文补丁  使用说明
 
 适合版本：Goggles Bridge 0.3.2 / Windows 10、11
 许可证：GPL-3.0-only（与原程序一致）
+
+【关于原作者】
+ 本补丁只是翻译，程序本体是 Ammaar Alam（普林斯顿大学）写的开源项目：
+   Goggles Bridge   https://github.com/Ammaar-Alam/goggles-bridge
+   源码仓库         https://github.com/Ammaar-Alam/g2-bridge
+ 感谢他公开源码和逆向资料，本补丁才能做出来。
+ 觉得好用请去原仓库点 Star；程序本身的问题请找原作者反馈。
