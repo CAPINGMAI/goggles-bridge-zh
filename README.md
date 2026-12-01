@@ -8,6 +8,31 @@ It only replaces interface text. No logic changes, no firmware changes, no netwo
 
 ---
 
+## 原作者与致谢 / Credits
+
+**本补丁只是翻译，程序本体全部功劳属于原作者。**
+
+| 项目 | 信息 |
+| --- | --- |
+| 程序名 | **Goggles Bridge**（仓库名 `g2-bridge`） |
+| 作者 | **Ammaar Alam**（美国普林斯顿大学，计算机科学专业） |
+| 程序源码 | https://github.com/Ammaar-Alam/g2-bridge |
+| 下载发布 | https://github.com/Ammaar-Alam/goggles-bridge/releases |
+| 首次发布 | 2026 年 11 月 12 日 |
+| 许可证 | **GPL-3.0-only** |
+| 技术路线 | 逆向分析 DJI 官方 App 协议，让电脑顶替手机向眼镜的「Virtual Flight」模式推流 |
+| 实测延迟 | 1080p100 下，显示器到镜片约 **12 ms**（Windows）/ 10 ms（macOS） |
+
+作者同时在仓库里公开了完整的**反向工程资料与工具**（协议文档、USB 会话分析、质量与延迟测量方法），
+见 `docs/PROTOCOL.md`、`docs/LATENCY.md`、`docs/research/`。
+
+如果你觉得这个程序好用，**请去原仓库点 Star**，有问题也请向原作者反馈，而不是找本补丁。
+
+> 本汉化补丁与原作者、DJI 均无隶属关系，属第三方社区作品。
+> 因为原程序是 GPL-3.0，本补丁修改其界面文件后同样以 GPL-3.0 开源。
+
+---
+
 ![界面预览](界面预览.png)
 
 ---
